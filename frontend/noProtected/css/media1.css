@@ -1,0 +1,873 @@
+/* шапка сайта */
+@media (max-width: 1600px){
+    .logo img{
+        width: 40px;
+    }
+    .logo h1{
+        line-height: 20px;
+        font-size: 30px;
+    }
+    nav ul{
+        gap: 7px;
+    }
+    li button{
+        line-height: 10px;
+        font-size: 12px;
+      }
+    li a{
+        margin-left: 12px;
+        font-size: 12px;
+    }
+}
+/* бургер меню */
+@media (max-width: 1000px){
+    .all_header{
+        width: 90%;
+     }
+    .header__burger-btn{
+        display: block;
+    }
+    .menu {
+        position: absolute;
+        right: -450px;
+        top: 0;
+        width: 450px;
+        background-color: white;
+        visibility: hidden;
+        padding-top: 100px;
+        transition: transform .5s, visibility .5s;
+    }
+    .menu__list {
+        display: block;
+    } 
+     li button{
+        background-color: white;
+        font-size: 24px;
+        display: block;
+        padding: 30px 0px 20px 40px;
+    }
+    li a{
+        font-size: 24px;
+        margin-left: 40px;
+        display: block;
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+    .open .menu{
+        transform: translateX(-100%);
+        visibility: visible;
+    }
+	.ooo p{
+		font-size: 16px;
+	}
+}
+
+/* боди */
+@media (width < 1920px){
+    .a1, .a2, .a3{
+        font-size: 21px;
+    }
+}
+@media (width < 1800px){
+    .a1, .a2, .a3{
+        font-size: 20px;
+    }
+}
+@media (width < 1700px){
+    .a1, .a2, .a3{
+        font-size: 19px;
+    }
+	
+}
+@media (width < 1600px){
+    .a1, .a2, .a3{
+        font-size: 18px;
+    }
+	.footer{
+		gap: 45px;
+	}
+	.bobyy h3, .form h3{
+		font-size: 20px;
+	}
+	.bobyy a{
+		font-size: 15px;
+	}
+}
+@media (width < 1460px){
+    .a1, .a2, .a3{
+        font-size: 17px;
+    }
+    .div9 p{
+        font-size: 17px;
+    }
+}
+@media (width < 1250px){
+    main{
+        width: 90%;
+    }
+    .all_header{
+        width: 90%;
+    }
+}
+@media (width < 1100px){
+    main h1{
+        margin-top: 120px;
+        margin-bottom: 35px;
+        font-size: 35px;
+    }
+    h2{
+        text-align: center;
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+    .div7, .div8{
+        width: 39%;
+    }
+    .div6 img{
+        width: 260px;
+    }
+    .div10 img{
+        width: 260px;
+    }
+    .div5, .div6, .div10, .div11, .div12, .div13{
+        width: 39%;
+    }
+    .div14, .div15, .div16{
+        width: 23%;
+    }
+    .div1, .div2, .div3, .div4{
+        width: 39%;
+        height: 270px;
+    }
+    .dop2{
+        margin-top: 35px;
+    }
+    .a2, .a3{
+        width: 39%;
+    }
+	.footer{
+		gap: 0;
+		padding: 50px 0 0 0;
+	}
+	.footer-1, .footer-2, .footer-3, .form{
+		width: 50%;
+		margin: 0;
+	}
+    .form{
+        padding-top: 50px;
+    }
+	.footer-1 a, .footer-2 a, .footer-3 a, .form a{
+		padding: 0 0 0 10%;
+	}
+	.footer-1 h3, .footer-2 h3, .footer-3 h3, .form h3{
+		padding: 0 0 0 10%;
+	}
+}
+@media (width < 920px){
+    .a1, .a2, .a3{
+        font-size: 16px;
+    }
+    .div9 p{
+        font-size: 16px;
+    }
+}
+@media (width < 865px){
+    .a1, .a2, .a3{
+        font-size: 15px;
+    }
+    .div9 p{
+        font-size: 15px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    .div14, .div15, .div16{
+        width: 23%;
+        height: 250px;
+    }
+}
+@media (width < 920px){
+    .ooo-logo{
+        margin-left: 15px;
+    }
+}
+@media (width < 800px){
+    .all-cards .card{
+        width: 196px;
+        height: 129.5px; 
+    }
+    .all-cards .card .front {
+        width: 196px;
+        height: 129.5px;
+    }
+    .all-cards .card .front img {
+        width: 196px;
+        height: 129.5px;
+        margin-top: -4px;
+    }
+    .all-cards .card .back .filter {
+        width: 196px;
+        height: 122.5px;
+    }
+    .all-cards .card .back p {
+        padding: 13px;
+        font-size: 13px;
+        color: white;
+        text-align: center;
+    }
+    .all-cards .card .back ol{
+        font-size: 13px;
+        color: white;
+        padding-left: 43px;
+    }
+    .all-cards .card .back ol li{
+        padding-bottom: 5px;
+    }
+    .div1, .div2, .div3, .div4{
+        height: 210px;
+        width: 37%;
+    }
+    .div5, .div6, .div7, .div8,  .div10, .div11, .div12, .div13{
+        width: 37%;
+        height: 220px;
+    }
+    .div14, .div15, .div16{
+        width: 22%;
+    }
+    .dop2{
+        margin-top: 30px;
+    }
+    .div10 img{
+        width: 180px;
+    }
+    .div6 img{
+        width: 210px;
+    }
+    .a1{
+        margin-bottom: 40px;
+    }
+    .a2, .a3{
+        width: 37%;
+    }
+    .a1 button{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .a2 button{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .a3 button{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div5 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div6 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div7 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div8 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div10 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div11 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div12 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div13 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div14 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div15 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div16 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div1 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div2 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div3 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    .div4 a{
+        padding: 7px 7px;
+        font-size: 12px;
+        width: 80px;
+    }
+    h2{
+       font-size: 20px;
+    }
+}
+@media (width < 768px){
+    .menu {
+        right: -250px;
+        width: 250px;
+    }
+	.bobyy h3, .form h3{
+		font-size: 16px;
+		margin: 0 0 20px 0;
+	}
+	.bobyy a{
+		font-size: 14px;
+		margin:  0 0 10px 0;
+	}
+	.footer{
+		padding: 20px 0 0 0;
+	}
+	.bobyy .container{
+		margin-top: 20px;
+	}
+	#footer-form{
+		font-size: 15px;
+		height: 45px;
+		width: 220px;
+	}
+	#footer-btn{
+		font-size: 15px;
+		width: 70px;
+		height: 45px;
+	}
+    .form{
+        padding-top: 20px;
+    }
+}
+@media (width < 740px){
+    h2{
+        font-size: 18px;
+    }
+    .a1 button{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .a2 button{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .a3 button{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div5 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div6 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div7 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div8 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div10 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div11 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div12 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div13 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div14 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div15 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div16 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .div1 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+    }
+    .div2 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+    }
+    .div3 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+    }
+    .div4 a{
+        padding: 5px 5px;
+        font-size: 8px;
+        width: 60px;
+        bottom: 20px;
+    }
+    .div11 table{
+        font-size: 16px;
+    }
+}
+@media (width < 650px){
+    .all_header{
+        padding: 12px 0 25px;
+     }
+    h2{
+        font-size: 16px;
+    }
+    .div14, .div15, .div16{
+        width: 20%;
+        height: 200px;
+    }
+    .a1, .a2, .a3{
+        font-size: 14px;
+    }
+    .div9 p{
+        font-size: 14px;
+    }
+    li a{
+        font-size: 10px;
+        line-height: 3px;
+        margin-left: 40px;
+    }
+    li button{
+        line-height: 3px;
+        font-size: 10px;
+    }
+    .menu {
+        right: -150px;
+        width: 150px;
+    }
+}
+@media (width < 620px){
+    .a1, .a2, .a3{
+        font-size: 13px;
+    }
+    .div9 p{
+        font-size: 13px;
+    }
+}
+@media (width < 600px){
+    h2{
+        font-size: 15px;
+    }
+}
+@media (width < 580px){
+    .all-cards .card{
+        width: 137.2px;
+        height: 90.65px; 
+    }
+    .all-cards .card .front {
+        width: 137.2px;
+        height: 90.65px;
+    }
+    .all-cards .card .front img {
+        width: 137.2px;
+        height: 90.65px;
+        margin-top: -3px;
+    }
+    .all-cards .card .back .filter {
+        width: 137.2px;
+        height: 85.75px;
+    }
+    .all-cards .card .back p {
+        padding: 10px;
+        font-size: 10px;
+        color: white;
+        text-align: center;
+    }
+    .all-cards .card .back ol{
+        font-size: 10px;
+        color: white;
+        padding-left: 27px;
+    }
+    .all-cards .card .back ol li{
+        padding-bottom: 5px;
+    }
+    .div1, .div2, .div3, .div4{
+        height: 150px;
+        width: 37%;
+        padding: 20px;
+    }
+    .div5, .div6, .div7, .div8,  .div10, .div11, .div12, .div13{
+        width: 37%;
+        height: 150px;
+        padding: 20px;
+    }
+    .div14, .div15, .div16{
+        width: 20%;
+        padding: 20px;
+        height: 160px;
+    }
+    .dop2{
+        margin-top: 30px;
+    }
+    .div10 img{
+        width: 135px;
+        margin-top: -15px;
+    }
+    .div6 img{
+        width: 125px;
+    }
+    .a1{
+        margin-bottom: 20px;
+    }
+    .a2, .a3{
+        width: 33%;
+    }
+    h2{
+        margin-bottom: 10px;
+        font-size: 11px;
+    }
+    .div9 h2{
+        margin-right: 90px;
+      }
+    .div14 a{
+        bottom: 10px;
+        left: 10px;
+    }
+    .div15 a{
+        bottom: 10px;
+        left: 10px;
+    }
+    .div16 a{
+        bottom: 10px;
+        left: 10px;
+    }
+    main h1{
+        text-align: center;
+        margin-top: 120px;
+        margin-bottom: 30px;
+        font-size: 30px;
+    }
+    .div11 table{
+        font-size: 12px;
+    }
+    table td{
+        padding: 5px;
+      }
+      table th{
+        padding: 5px;
+    }
+    .a1 img{
+        width: 45px;
+        margin: 0 0 0 10px;
+    }
+    .div9 img{
+        width: 35px;
+    }
+}
+@media (width < 565px){
+    .a1, .a2, .a3{
+        font-size: 11px;
+    }
+    .div9 p{
+        font-size: 11px;
+    }
+	.ooo p{
+		font-size: 14px;
+	}
+	.ooo{
+		align-items: center;
+		gap: 30px;
+	}
+}
+@media (width < 460px){
+    #footer-form{
+        width: 200px;
+    }
+}
+/* телефон */
+@media (width < 426px){
+    h2{
+        font-size: 15px
+    }
+    .div9 p{
+        font-size: 13px;
+    }
+    /* актуальное */
+    .actuality{
+        flex-flow: column;
+    }
+    .a1, .a2,.a3{
+        padding: 20px;
+    }
+    .a1, .a2{
+        margin-bottom: 40px;
+    }
+    .a1, .a2, .a3{
+        width: 90%;
+        font-size: 13px;
+    }
+    .a1 h2{
+        margin: auto;
+    }
+    .div9 h2{
+        margin: auto;
+        margin-bottom: 15px;
+    }
+    .a1 img{
+        display: none;
+    }
+    /* кредиты */
+    .grid3{
+        flex-flow: column;
+    }
+    .div5, .div6{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div5{
+        margin-bottom: 40px;
+    }
+    .div6 img{
+        width: 180px;
+    }
+    /* инвестиции */
+    .invist{
+        flex-flow: column;
+    }
+    .div7, .div8{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div7{
+        margin-bottom: 40px;
+    }
+    .div9{
+        margin-top: 40px;
+        padding: 20px;
+    }
+    .dop2{
+        display: none;
+    }
+    /* продукты */
+    .prodykt1{
+        flex-flow: column;
+        margin-bottom: 40px;
+    }
+    .prodykt2{
+        flex-flow: column;
+    }
+    .div1, .div2, .div3, .div4{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div1, .div3{
+        margin-bottom: 40px;
+    }
+    .all-cards .card{
+        width: 196px;
+        height: 129.5px; 
+    }
+    .all-cards .card .front {
+        width: 196px;
+        height: 129.5px;
+    }
+    .all-cards .card .front img {
+        width: 196px;
+        height: 129.5px;
+        margin-top: -4px;
+    }
+    .all-cards .card .back .filter {
+        width: 196px;
+        height: 122.5px;
+    }
+    .all-cards .card .back p {
+        padding: 13px;
+        font-size: 13px;
+        color: white;
+        text-align: center;
+    }
+    .all-cards .card .back ol{
+        font-size: 13px;
+        color: white;
+        padding-left: 43px;
+    }
+    .all-cards .card .back ol li{
+        padding-bottom: 5px;
+    }
+    /* обмен валют */
+    .valut{
+        flex-flow: column;
+    }
+    .div10, .div11{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div10{
+        margin-bottom: 40px;
+    }
+    .div10 img{
+        width: 200px;
+    }
+    /* страхование */
+    .strashovanie{
+        flex-flow: column;
+    }
+    .div12, .div13{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div12{
+        margin-bottom: 40px;
+    }
+    /* дополнительно */
+    .dopolnitelno{
+        flex-flow: column;
+    }
+    .div14, .div15, .div16{
+        width: 90%;
+        height: 190px;
+        padding: 20px;
+    }
+    .div14, .div15{
+        margin-bottom: 40px;
+    }
+	.footer-1, .footer-2, .footer-3, .form{
+		width: 100%;
+	}
+	.footer{
+		gap: 20px;
+	}
+	.bobyy a{
+		font-size: 16px;
+	}
+	.bobyy h3, .form h3{
+		font-size: 20px;
+	}
+	.form h3{
+		text-align: center;
+	}
+	#footer-form{
+		margin: 0;
+	}
+	.form-container{
+		display: flex;
+		flex-flow: row;
+		align-items: center;
+		justify-content: center	;
+	}
+	.ooo p{
+		font-size: 12px;
+	}
+}
+@media (width < 390px){
+    .a1, .a2, .a3{
+        font-size: 11px;
+    }
+    .div9 p{
+        font-size: 11px;
+    }
+}
+@media (width < 310px){
+    .a1, .a2, .a3{
+        font-size: 10px;
+    }
+    .div9 p{
+        font-size: 10px;
+    }
+}

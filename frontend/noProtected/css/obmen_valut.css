@@ -1,0 +1,90 @@
+/* Обмен валют */
+.div10 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  color: black;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div10 a:hover{
+  background-color: #cee1e9;
+}
+.div11 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  color: black;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div11 a:hover{
+  background-color: #cee1e9;
+}
+.div10, .div11{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 42%;
+  height: 300px;
+}
+.valut{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div10{
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+.div10:hover{
+  transform: scale(1.05);
+}
+.div11{
+  transition: transform 0.3s ease-in-out;
+}
+.div11:hover{
+  transform: scale(1.05);
+}
+.div11 table{
+  border-radius: 10px;
+  background-color: #cee1e9;
+  border-collapse: collapse;
+  width: 100%;
+  height: 60%;
+}
+table td{
+  padding: 10px;
+  text-align: center;
+}
+table th{
+  font-weight: 500;
+  padding: 10px;
+}
+.div10 img{
+  width: 280px;
+}
+.div10 h2{
+  margin-bottom: 30px;
+}

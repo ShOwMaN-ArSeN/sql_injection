@@ -1,0 +1,92 @@
+/*Инвестиции*/
+.div7 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: black;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div7 a:hover{
+  background-color: #cee1e9;
+}
+.div8 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  color: black;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div8 a:hover{
+  background-color: #cee1e9;
+}
+  .div7, .div8, .div9{
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 21px;
+    color: black;
+    position: relative;
+  }
+  .invist{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+  }
+  .div7{
+    background-image: url(../foto/11.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+    width: 42%;
+    height: 300px;
+    transition: transform 0.3s ease-in-out;
+  }
+  .div7:hover{
+    transform: scale(1.05);
+  }
+  .div8{
+    background-image: url(../foto/8.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+    width: 42%;
+    height: 300px;
+    transition: transform 0.3s ease-in-out;
+  }
+  .div8:hover{
+    transform: scale(1.05);
+  }
+  .dop2{
+    width: 70px;
+    float: left;
+    margin-right: 30px;
+    margin-top: 65px;
+  }
+  .div9{
+    display: flex;
+    flex-flow: row;
+    margin-top: 70px;
+  }
+  .div9 h2{
+    margin-right: 150px;
+  }

@@ -1,0 +1,111 @@
+/*Актуальное*/
+.a1 button{
+    border-radius: 5px;
+    border: 0px;
+    background: #F5F5F5;
+    padding: 8px 16px;
+    font-size: 15px;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    width: 110px;
+    transition: background-color 0.4s ease-in-out;
+  }
+  .a1 button:hover{
+    background-color: white;
+  }
+  .a2 button{
+    border-radius: 5px;
+    border: 0px ;
+    background: #F5F5F5;
+    padding: 8px 16px;
+    font-size: 15px;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    width: 110px;
+    transition: background-color 0.4s ease-in-out;
+  }
+  .a2 button:hover{
+    background-color: #cee1e9;
+  }
+  .a3 button{
+    border-radius: 5px;
+    border: 0px ;
+    background: #F5F5F5;
+    padding: 8px 16px;
+    font-size: 15px;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    width: 110px;
+    transition: background-color 0.4s ease-in-out;
+  }
+  .a3 button:hover{
+    background-color: #cee1e9;
+  }
+  .a1, .a2, .a3{
+      background-color: white;
+      padding: 30px;
+      font-size: 21px;
+      color: black;
+      border-radius: 15px;
+  }
+  .a1{
+    background-color: #cee1e9;
+    display: flex;
+    flex-flow: row;
+    position: relative;
+    height: 190px;
+    margin-bottom: 70px;
+    transition: transform 0.3s ease-in-out,  height .5s ease-in-out;
+  }
+  .a1:hover{
+    transform: scale(1.05);
+  }
+  .a1 h2{
+    margin-left: 135px;
+  }
+  .dop1{
+    width: 70px;
+    float: right;
+    margin-left: 30px;
+    margin-top: 0px;
+  }
+  .actuality{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+  }
+  .a2{
+    position: relative;
+    width: 42%;
+    height: 240px;
+    transition: transform 0.3s ease-in-out, height .5s ease-in-out;
+  }
+  .a2:hover{
+    transform: scale(1.05);
+  }
+  .a3{
+    position: relative;
+    width: 42%;
+    height: 240px;
+    transition: transform 0.3s ease-in-out, height .5s ease-in-out;
+  }
+  .a3:hover{
+    transform: scale(1.05);
+  }
+  #text2, #text3, #text1, #text1_1{
+    visibility: hidden; /* видимость */
+    opacity: 0; /* прозрачность */
+    /* transition: all 1s ease-in-out; */
+  }
+  .a1 p{
+    margin-top: 20px;
+  }
+  .a2 p{
+    margin-top: 20px;
+  }
+  .a3 p{
+    margin-top: 20px;
+  }

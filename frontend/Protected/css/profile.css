@@ -1,0 +1,133 @@
+body{
+    background-color: #F5F5F5;
+    height: 100vh;
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.g{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0dddd;
+  text-align: center;
+  transition: background-color 0.4s ease-in-out;
+  margin: 20px;
+  cursor: pointer;
+}
+
+.g:hover{
+    background-color: rgb(190, 186, 186);
+}
+
+.gg{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 0;
+}
+
+img{
+    width: 20px;
+    margin-top: 10px;
+}
+
+main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+}
+.profile-container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eaeaea;
+    margin-bottom: 30px;
+}
+.user-info h1 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+.user-id, .member-since {
+    margin: 4px 0;
+    color: #7f8c8d;
+    font-size: 14px;
+}
+.balances-section h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    font-size: 22px;
+}
+.balances-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.balance-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eaeaea;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.card-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 18px;
+}
+.card-number {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+.balance-amount {
+    margin-bottom: 20px;
+}
+.amount {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+.currency {
+    color: #7f8c8d;
+    margin-left: 8px;
+    font-size: 16px;
+}
+.btn-secondary {
+    background: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    color: #2c3e50;
+}
+
+
+
+
+
+
+

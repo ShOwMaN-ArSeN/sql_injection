@@ -1,0 +1,484 @@
+/*боди сайта*/
+* {
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-color: #F5F5F5;
+  font-family: sans-serif;
+  scroll-behavior: smooth;
+}
+main{
+  width: 70%;
+  margin: auto;
+  margin-top: 80px;
+}
+/* Шапка сайта */
+.text{
+  margin: auto;
+}
+.text h1{
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 25px;
+  font-size: 50px;
+}
+.text h4{
+  color: grey;
+  text-align: center;
+  font-size: 16px;
+}
+.head{
+  display: flex;
+  flex-flow: row;
+}
+.foto{
+  margin-top: 30px;
+  margin-right: 10px;
+}
+.g{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0dddd;
+  text-align: center;
+  transition: background-color 0.4s ease-in-out;
+  margin: 20px;
+}
+.g:hover{
+    background-color: rgb(190, 186, 186);
+}
+.img_heder{
+    width: 20px;
+    margin-top: 10px;
+}
+/* Боди сайта */
+.div1, .div2, .div3, .div4{
+  background-color: white;
+  position: relative;
+  padding: 30px;
+  font-size: 21px;
+  color: black;
+  border-radius: 15px;
+  display: flex;
+  flex-flow: row;
+  height: 300px;
+  margin-bottom: 70px;
+  transition: transform 0.3s ease-in-out,  height .5s ease-in-out;
+}
+.div1:hover{
+  transform: scale(1.05);
+}
+.div2:hover{
+  transform: scale(1.05);
+}
+.div3:hover{
+  transform: scale(1.05);
+}
+.div4:hover{
+  transform: scale(1.05);
+}
+/* Первый блок */
+.div1{
+  display: flex;
+  flex-flow: row;
+}
+.car{
+  float: right;
+  margin-left: 140px;
+}
+.dop1{
+  display: flex;
+  flex-flow: row;
+}
+.dop1_1{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop1_2{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop1_3{
+  width: 200px;
+}
+.dop1_1 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop1_2 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop1_3 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+h3{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+h2{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.p1{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+  width: 800px;
+  margin-bottom: 30px;
+}
+.div1 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #babbbb;
+  padding: 8px 0;
+  line-height: 25px;
+  text-align: center;
+  font-size: 16px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 150px;
+  height: 25px;
+  color: black;
+  transition: background-color 0.4s ease-in-out;
+}
+.div1 a:hover{
+  background-color: #97a1aa;
+}
+/* Второй блок */
+.div2{
+  display: flex;
+  flex-flow: row;
+}
+.dom{
+  float: right;
+  margin-left: 130px;
+}
+.dop2{
+  display: flex;
+  flex-flow: row;
+}
+.dop2_1{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop2_2{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop2_3{
+  width: 200px;
+}
+.dop2_1 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop2_2 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop2_3 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+h3{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+h2{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.p2{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+  width: 800px;
+  margin-bottom: 30px;
+}
+.div2 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #babbbb;
+  padding: 8px 0;
+  line-height: 25px;
+  text-align: center;
+  font-size: 16px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 150px;
+  height: 25px;
+  color: black;
+  transition: background-color 0.4s ease-in-out;
+}
+.div2 a:hover{
+  background-color: #97a1aa;
+}
+/* Третий блок */
+.div3{
+  display: flex;
+  flex-flow: row;
+}
+.plain{
+  float: right;
+  margin-left: 140px;
+}
+.dop3{
+  display: flex;
+  flex-flow: row;
+}
+.dop3_1{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop3_2{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop3_3{
+  width: 200px;
+}
+.dop3_1 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop3_2 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop3_3 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+h3{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+h2{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.p3{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+  width: 800px;
+  margin-bottom: 30px;
+}
+.div3 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #babbbb;
+  padding: 8px 0;
+  line-height: 25px;
+  text-align: center;
+  font-size: 16px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 150px;
+  height: 25px;
+  color: black;
+  transition: background-color 0.4s ease-in-out;
+}
+.div3 a:hover{
+  background-color: #97a1aa;
+}
+/* Четвёртый блок */
+.div4{
+  display: flex;
+  flex-flow: row;
+}
+.hos{
+  float: right;
+  margin-left: 140px;
+}
+.dop4{
+  display: flex;
+  flex-flow: row;
+}
+.dop4_1{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop4_2{
+  width: 200px;
+  margin-right: 90px;
+}
+.dop4_3{
+  width: 200px;
+}
+.dop4_1 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop4_2 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+.dop4_3 p{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+}
+h3{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+h2{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.p4{
+  color: rgb(94, 93, 93);
+  font-size: 18px;
+  width: 800px;
+  margin-bottom: 30px;
+}
+.div4 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #babbbb;
+  padding: 8px 0;
+  line-height: 25px;
+  text-align: center;
+  font-size: 16px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 150px;
+  height: 25px;
+  color: black;
+  transition: background-color 0.4s ease-in-out;
+}
+.div4 a:hover{
+  background-color: #97a1aa;
+}
+/* Подвал сайта */
+footer{
+  background-color: white;
+  padding-bottom: 30px;
+  margin-top: 150px;
+}
+.footer{
+  width: 100%;
+  color: black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  gap: 70px;
+}
+.bobyy{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bobyy .container{
+	display: flex;
+	flex-direction: column;
+	margin-top: 50px;
+	width: 200px;
+}
+.form{
+  margin-top: 50px;
+}
+h3{
+  font-size: 22px;
+}
+a{
+  font-size: 17px;
+}
+.bobyy h3{
+  margin-bottom: 30px;
+  color: rgb(102, 100, 100);
+}
+.bobyy h3:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.bobyy a{
+  color: grey;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.bobyy a:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.form h3{
+  margin-bottom: 30px;
+  color: rgb(78, 76, 76);
+}
+.form h3:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.icon{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.icon-foto{
+  width: 16px;
+}
+#footer-form{
+  width: 250px;
+  height: 50px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  padding-left: 10px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  background-color: #F5F5F5;
+}
+#footer-form::placeholder{
+  color: rgb(147, 146, 146);
+  margin-top: 20px;
+  padding-left: 10px;
+}
+#footer-btn{
+  width: 100px;
+  height: 50px;
+  background-color: #97a1aa;
+  outline: none;
+  border: none;
+  color: black;
+  font-size: 18px;
+  border-radius: 10px;
+  transition: background-color 0.4s ease-in-out
+}
+#footer-btn:hover{
+  cursor: pointer;
+  background-color: #86898f;
+}
+.ooo{
+  display: flex;
+  align-items: end;
+  margin-top: 50px;
+  gap: 60px;
+  line-height: 15px;
+  justify-content: center;
+}
+.ooo-logo{
+  gap: 5px;
+  display: flex;
+  align-items: end;
+  line-height: 15px;
+  justify-content: center;
+}
+.footer-logo{
+  width: 25px;
+}
+h5{
+  font-size: 18px;
+}
+.ooo p{
+  font-size: 18px;
+  color: grey;
+} 

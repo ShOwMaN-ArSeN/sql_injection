@@ -1,0 +1,171 @@
+/*Продукты*/
+.div1 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  color: black;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div1 a:hover{
+  background-color: #cee1e9;
+}
+.div2 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  color: black;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div2 a:hover{
+  background-color: #cee1e9;
+}
+.div3 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  color: black;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div3 a:hover{
+  background-color: #cee1e9;
+}
+.div4 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0px;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  color: black;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div4 a:hover{
+  background-color: #cee1e9;
+}
+.div1, .div2, .div3, .div4{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  height: 300px;
+  width: 42%;
+  transition: transform 0.3s ease-in-out;
+}
+.prodykt1{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  margin-bottom: 70px;
+}
+.prodykt2{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div1:hover{
+transform: scale(1.05);
+}
+.div2:hover{
+transform: scale(1.05);
+}
+.div3:hover{
+transform: scale(1.05);
+}
+.div4:hover{
+transform: scale(1.05);
+}
+.all-cards .card{
+  position: relative;
+  margin: auto;
+  width: 280px;
+  height: 185px; 
+}
+.all-cards .card .front {
+  width: 280px;
+  height: 185px;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  transition: transform 0.8s ease-in-out, z-index 0.8s ease-in-out;
+  transform: perspective(900px) rotateY(0deg);
+}
+.all-cards .card .front img {
+  width: 280px;
+  height: 185px;
+  margin-top: -5px;
+}
+.all-cards  .card .back {
+  background-color: #97a1aa;
+  border-radius: 10px;
+  transform: scale(1, 1);
+  z-index: -10;
+  transition: transform 0.8s ease-in-out, z-index 0.8s ease-in-out;
+  transform: perspective(900px) rotateY(180deg);
+}
+.all-cards .card .back .filter {
+  width: 280px;
+  height: 175px;
+}
+.all-cards .card .back p {
+  padding: 20px;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+}
+.all-cards .card .back ol{
+  font-size: 20px;
+  color: white;
+  padding-left: 58px;
+}
+.all-cards .card .back ol li{
+  padding-bottom: 5px;
+}

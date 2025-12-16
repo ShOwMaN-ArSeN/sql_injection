@@ -1,0 +1,858 @@
+* {
+    margin: 0;
+    padding: 0;
+ }
+ body{
+   background-color: #F5F5F5;
+   font-family: initial;
+ }
+ header{
+   background-color: white;
+   margin: 0 auto;
+   width: 100%;
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 10;
+ }
+ .all_header{
+   display: flex;
+   justify-content: space-between;
+   align-items: end;
+   width: 70%;
+   margin: auto;
+   padding: 20px 0 40px;
+ }
+ .logo{
+   display: flex;
+   align-items: end;
+   gap: 3px;
+ }
+ .logo img{
+   width: 50px;
+ }
+ .logo h1{
+   line-height: 30px;
+   font-size: 40px;
+ }
+ a{
+   text-decoration: none;
+   color: black;
+   line-height: 10px;
+ }
+ nav ul{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+ }
+ ul li{
+   list-style-type: none;
+   font-size: 15px;
+   transition: transform 0.3s ease-in-out;
+ }
+ ul li:hover{
+ transform: scale(1.15);
+}
+.link{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+ .arrow{
+  width: 20px;
+} 
+
+/*боди сайта*/
+main{
+  width: 70%;
+  margin: auto;
+  margin-top:  170px;
+}
+main h1{
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 50px;
+  font-size: 50px;
+}
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+/*Актуальное*/
+.a1 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.a1 button:hover{
+  background-color: white;
+}
+.a2 button{
+  border-radius: 2px;
+  border: 0px ;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+#text{
+  visibility: hidden; /* видимость */
+  opacity: 0; /* прозрачность */
+  transition: all .5s ease-in-out;
+}
+
+.a2 button:hover{
+  background-color: #cee1e9;
+}
+.a3 button{
+  border-radius: 2px;
+  border: 0px ;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.a3 button:hover{
+  background-color: #cee1e9;
+}
+.a1, .a2, .a3{
+    background-color: white;
+    padding: 30px;
+    font-size: 21px;
+    color: black;
+    border-radius: 15px;
+}
+.a1{
+  background-color: #cee1e9;
+  display: flex;
+  flex-flow: row;
+  position: relative;
+  height: 190px;
+  margin-bottom: 70px;
+  transition: transform 0.3s ease-in-out;
+}
+.a1:hover{
+  transform: scale(1.05);
+}
+.a1 h2{
+  margin-left: 135px;
+}
+.dop1{
+  width: 70px;
+  float: right;
+  margin-left: 30px;
+  margin-top: 0px;
+}
+.actuality{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.a2{
+  position: relative;
+  width: 42%;
+  height: 220px;
+  transition: transform 0.3s ease-in-out, height .5s ease-in-out;
+}
+.a2:hover{
+  transform: scale(1.05);
+}
+.a3{
+  position: relative;
+  width: 42%;
+  height: 220px;
+  transition: transform 0.3s ease-in-out;
+}
+.a3:hover{
+  transform: scale(1.05);
+}
+
+/*Кредитование*/
+.div5 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div5 button:hover{
+  background-color: #cee1e9;
+}
+.div6 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div6 button:hover{
+  background-color: #cee1e9;
+}
+.div5, .div6{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 42%;
+  height: 300px;
+}
+.grid3{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div5{
+  grid-area: a;
+  background-image: url(foto/14.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div5:hover{
+  transform: scale(1.05);
+}
+.div6{
+  grid-area: b;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+.div6:hover{
+  transform: scale(1.05);
+}
+.div6 img{
+  width: 280px;
+}
+.div6 h2{
+  margin-bottom: 0px;
+}
+
+/*Инвестиции*/
+.div7 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div7 button:hover{
+  background-color: #cee1e9;
+}
+.div8 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div8 button:hover{
+  background-color: #cee1e9;
+}
+.div7, .div8, .div9{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+}
+.invist{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div7{
+  background-image: url(foto/11.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  width: 42%;
+  height: 300px;
+  transition: transform 0.3s ease-in-out;
+}
+.div7:hover{
+  transform: scale(1.05);
+}
+.div8{
+  background-image: url(foto/8.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  width: 42%;
+  height: 300px;
+  transition: transform 0.3s ease-in-out;
+}
+.div8:hover{
+  transform: scale(1.05);
+}
+.dop2{
+  width: 70px;
+  float: left;
+  margin-right: 30px;
+  margin-top: 65px;
+}
+.div9{
+  display: flex;
+  flex-flow: row;
+  margin-top: 70px;
+}
+.div9 h2{
+  margin-right: 170px;
+}
+
+/*Продукты*/
+.div1 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div1 button:hover{
+  background-color: #cee1e9;
+}
+.div2 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div2 button:hover{
+  background-color: #cee1e9;
+}
+.div3 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div3 button:hover{
+  background-color: #cee1e9;
+}
+.div4 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div4 button:hover{
+  background-color: #cee1e9;
+}
+.div1, .div2, .div3, .div4{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  height: 300px;
+  width: 42%;
+}
+.prodykt1{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  margin-bottom: 70px;
+}
+.prodykt2{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div1{
+text-align: center;
+transition: transform 0.3s ease-in-out;
+}
+.div1:hover{
+transform: scale(1.05);
+}
+.div2{
+text-align: center;
+transition: transform 0.3s ease-in-out;
+}
+.div2:hover{
+transform: scale(1.05);
+}
+.div3{
+text-align: center;
+transition: transform 0.3s ease-in-out;
+}
+.div3:hover{
+transform: scale(1.05);
+}
+.div4{
+text-align: center;
+transition: transform 0.3s ease-in-out;
+}
+.div4:hover{
+transform: scale(1.05);
+}
+.div1 img{
+width: 280px;
+transform: rotateY(0deg);
+transition: transform .7s ease-in-out;
+}
+.div2 img{
+width: 280px;
+}
+.div3 img{
+width: 280px;
+}
+.div4 img{
+width: 280px;
+}
+/* .back {
+  position: relative;
+}
+.back img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin:  0 auto;
+}
+#imgText{
+  position: absolute;
+  width: 200px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  top: 20px;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 2s ease-in-out;
+} */
+
+/* Обмен валют */
+.div10 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div10 button:hover{
+  background-color: #cee1e9;
+}
+.div11 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div11 button:hover{
+  background-color: #cee1e9;
+}
+.div10, .div11{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 42%;
+  height: 300px;
+}
+.valut{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div10{
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+.div10:hover{
+  transform: scale(1.05);
+}
+.div11{
+  transition: transform 0.3s ease-in-out;
+}
+.div11:hover{
+  transform: scale(1.05);
+}
+.div11 table{
+  border-radius: 10px;
+  background-color: #cee1e9;
+  border-collapse: collapse;
+  width: 100%;
+  height: 60%;
+}
+table td{
+  padding: 10px;
+  text-align: center;
+}
+table th{
+  font-weight: 500;
+  padding: 10px;
+}
+.div10 img{
+  width: 280px;
+}
+.div10 h2{
+  margin-bottom: 30px;
+}
+
+/* Страхование */
+.div12 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div12 button:hover{
+  background-color: #cee1e9;
+}
+.div13 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div13 button:hover{
+  background-color: #cee1e9;
+}
+.strashovanie{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div12, .div13{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 42%;
+  height: 300px;
+}
+.div12{
+  text-align: center;
+  background-image: url(foto/2.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div12:hover{
+  transform: scale(1.05);
+}
+.div13{
+  background-image: url(foto/9.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div13:hover{
+  transform: scale(1.05);
+}
+
+/* Дополнительно */
+.div14, .div15, .div16{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 25%;
+  height: 350px;
+}
+.dopolnitelno{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div14{
+  text-align: center;
+  background-image: url(foto/12.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div14:hover{
+  transform: scale(1.05);
+}
+.div15{
+  text-align: center;
+  background-image: url(foto/15.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div15:hover{
+  transform: scale(1.05);
+}
+.div16{
+  text-align: center;
+  background-image: url(foto/16.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div16:hover{
+  transform: scale(1.05);
+}
+.div14 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div14 button:hover{
+  background-color: #cee1e9;
+}
+.div15 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div15 button:hover{
+  background-color: #cee1e9;
+}
+.div16 button{
+  border-radius: 2px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 16px;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div16 button:hover{
+  background-color: #cee1e9;
+}
+
+/* Подвал сайта*/
+footer{
+  background-color: white;
+  padding-bottom: 30px;
+  margin-top: 150px;
+}
+.footer{
+  width: 100%;
+  height: 250px;
+  color: black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+.bobyy{
+  display: flex;
+  flex-direction: column;
+  margin-right: 100px;
+  margin-top: 50px;
+}
+.form{
+  margin-top: 50px;
+}
+h3{
+  font-size: 22px;
+}
+a{
+  font-size: 17px;
+}
+.bobyy h3{
+  margin-bottom: 30px;
+  color: rgb(102, 100, 100);
+}
+.bobyy h3:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.bobyy a{
+  color: grey;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.bobyy a:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.form h3{
+  margin-bottom: 30px;
+  color: rgb(78, 76, 76);
+}
+.form h3:hover{
+  color: black;
+  transition: 0.4s ease-in-out;
+}
+.icon{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.icon-foto{
+  width: 16px;
+}
+#footer-form{
+  width: 250px;
+  height: 50px;
+  border-radius: 10px;
+  outline: none;
+  border: none;
+  padding-left: 10px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  background-color: #F5F5F5;
+}
+#footer-form::placeholder{
+  color: rgb(147, 146, 146);
+}
+#footer-btn{
+  width: 100px;
+  height: 50px;
+  background-color: #cee1e9;
+  outline: none;
+  border: none;
+  color: black;
+  font-size: 18px;
+  border-radius: 10px;
+}
+#footer-btn:hover{
+  cursor: pointer;
+  background-color: #3c809d;
+  transition: 0.4s ease-in-out;
+}
+.ooo{
+  display: flex;
+  align-items: end;
+  margin-top: 100px;
+  gap: 60px;
+  line-height: 15px;
+  justify-content: center;
+}
+.ooo-logo{
+  gap: 5px;
+  display: flex;
+  align-items: end;
+  line-height: 15px;
+  justify-content: center;
+}
+.footer-logo{
+  width: 25px;
+}
+h5{
+  font-size: 18px;
+}
+.ooo p{
+  font-size: 18px;
+  color: grey;
+} 
+
+

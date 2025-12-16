@@ -1,0 +1,73 @@
+@media (width < 1200px){
+    main{
+        width: 45%;
+    }
+    p{
+        width: 45%;
+    }
+}
+@media (width < 900px){
+    main{
+        width: 50%;
+    }
+    p{
+        width: 50%;
+    }
+}
+@media (width < 800px){
+    main{
+        width: 55%;
+    }
+    p{
+        width: 55%;
+    }
+}
+@media (width < 750px){
+    main{
+        width: 65%;
+    }
+    p{
+        width: 65%;
+    }
+}
+@media (width < 630px){
+    main{
+        width: 75%;
+    }
+    p{
+        width: 75%;
+    }
+}
+@media (width < 550px){
+    main{
+        width: 85%;
+    }
+    p{
+        width: 85%;
+    }
+}
+@media (width < 490px){
+    main{
+        width: 90%;
+    }
+    p{
+        width: 90%;
+    }
+}
+@media (width < 450px){
+    .form{
+        padding-right: 30px;
+        padding-left: 30px;
+    }
+}
+@media (width < 400px){
+    .form{
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+}
+@media (width < 400px){
+    .voity{
+        font-size: 16px;
+    }
+}

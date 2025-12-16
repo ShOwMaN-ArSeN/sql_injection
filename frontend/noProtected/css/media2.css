@@ -1,0 +1,1214 @@
+@media (width < 1860px){
+    .car{
+        margin-left: 110px;
+    }
+    .dom{
+        margin-left: 95px;
+    }
+    .plain{
+        margin-left: 100px;
+    }
+    .hos{
+        margin-left: 110px;
+    }
+}
+@media (width < 1800px){
+    .car{
+        margin-left: 50px;
+    }
+    .dom{
+        margin-left: 25px;
+    }
+    .plain{
+        margin-left: 50px;
+    }
+    .hos{
+        margin-left: 50px;
+    }
+}
+@media (width < 1700px){
+    .car{
+        margin-left: 50px;
+    }
+    .dom{
+        margin-left: 40px;
+    }
+    .plain{
+        margin-left: 50px;
+    }
+    .hos{
+        margin-left: 60px;
+    }
+    .p1, .p2, .p3, .p4{
+        font-size: 18px;
+        width: 600px;
+        margin-bottom: 30px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 150px;
+        margin-right: 60px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 150px;
+        margin-right: 60px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 150px;
+    }
+}
+@media (width < 1600px){
+	.footer{
+		gap: 50px;
+	}
+	.bobyy h3, .form h3{
+		font-size: 20px;
+	}
+	.bobyy a{
+		font-size: 15px;
+	}
+}
+@media (width < 1435px){
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 130px;
+        margin-right: 40px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 130px;
+        margin-right: 40px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 130px;
+    }
+    .p1, .p2, .p3, .p4{
+        width: 500px;
+    }
+    .car{
+        margin-left: 130px;
+    }
+    .dom{
+        margin-left: 120px;
+    }
+    .plain{
+        margin-left: 130px;
+    }
+    .hos{
+        margin-left: 150px;
+    }
+}
+    @media (width < 1405px){
+        .car{
+            margin-left: 100px;
+        }
+        .dom{
+            margin-left: 100px;
+        }
+        .plain{
+            margin-left: 100px;
+        }
+        .hos{
+            margin-left: 120px;
+        }
+    }
+    @media (width < 1380px){
+        .car{
+            margin-left: 80px;
+        }
+        .dom{
+            margin-left: 80px;
+        }
+        .plain{
+            margin-left: 80px;
+        }
+        .hos{
+            margin-left: 100px;
+        }
+    }
+    @media (width < 1350px){
+        .car{
+            margin-left: 60px;
+        }
+        .dom{
+            margin-left: 60px;
+        }
+        .plain{
+            margin-left: 60px;
+        }
+        .hos{
+            margin-left: 80px;
+        }
+    }
+    @media (width < 1320px){
+        .car{
+            margin-left: 40px;
+        }
+        .dom{
+            margin-left: 40px;
+        }
+        .plain{
+            margin-left: 40px;
+        }
+        .hos{
+            margin-left: 60px;
+        }
+    }
+    @media (width < 1290px){
+        .car{
+            margin-left: 20px;
+        }
+        .dom{
+            margin-left: 20px;
+        }
+        .plain{
+            margin-left: 20px;
+        }
+        .hos{
+            margin-left: 40px;
+        }
+    }
+    @media (width < 1265px){
+        .div1, .div2, .div3, .div4{
+            height: 280px;
+            padding: 20px;
+        }
+        .div1 a{
+            bottom: 20px;
+            left: 20px;
+        }
+        .div2 a{
+            bottom: 20px;
+            left: 20px;
+        }
+        .div3 a{
+            bottom: 20px;
+            left: 20px;
+        }
+        .div4 a{
+            bottom: 20px;
+            left: 20px;
+        }
+        .car{
+            margin-left: 100px;
+            height: 230px;
+        }
+        .dom{
+            margin-left: 85px;
+            height: 250px;
+        }
+        .plain{
+            margin-left: 90px;
+            height: 260px;
+        }
+        .hos{
+            margin-left: 100px;
+            height: 250px;
+        }
+        .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+            width: 120px;
+            margin-right: 30px;
+        }
+        .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+            width: 120px;
+            margin-right: 30px;
+        }
+        .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+            width: 120px;
+        }
+        h3, h2{
+            font-size: 16px;
+        }
+        .p1, .p2, .p3, .p4{
+            font-size: 12px;
+            width: 450px;
+        }
+        .dop1_1 p{
+            font-size: 12px;
+        }
+        .dop1_2 p{
+            font-size: 12px;
+        }
+        .dop1_3 p{
+            font-size: 12px;
+        }
+        .dop2_1 p{
+            font-size: 12px;
+        }
+        .dop2_2 p{
+            font-size: 12px;
+        }
+        .dop2_3 p{
+            font-size: 12px;
+        }
+        .dop3_1 p{
+            font-size: 12px;
+        }
+        .dop3_2 p{
+            font-size: 12px;
+        }
+        .dop3_3 p{
+            font-size: 12px;
+        }
+        .dop4_1 p{
+            font-size: 12px;
+        }
+        .dop4_2 p{
+            font-size: 12px;
+        }
+        .dop4_3 p{
+            font-size: 12px;
+        }
+    }
+@media (width < 1205px){
+    .car{
+        margin-left: 60px;
+    }
+    .dom{
+        margin-left: 45px;
+    }
+    .plain{
+        margin-left: 50px;
+    }
+    .hos{
+        margin-left: 60px;
+    }
+}
+@media (width < 1150px){
+    .car{
+        margin-left: 20px;
+    }
+    .dom{
+        margin-left: 5px;
+    }
+    .plain{
+        margin-left: 10px;
+    }
+    .hos{
+        margin-left: 20px;
+    }
+}
+@media (width < 1100px){
+    .footer{
+		gap: 0;
+		padding: 50px 0 0 0;
+	}
+	.footer-1, .footer-2, .footer-3, .form{
+		width: 50%;
+		margin: 0;
+	}
+    .form{
+        padding-top: 45px;
+    }
+	.footer-1 a, .footer-2 a, .footer-3 a, .form a{
+		padding: 0 0 0 10%;
+	}
+	.footer-1 h3, .footer-2 h3, .footer-3 h3, .form h3{
+		padding: 0 0 0 10%;
+	}
+}
+@media (width < 1070px){
+    .car{
+        margin-left: 20px;
+    }
+    .dom{
+        margin-left: 5px;
+    }
+    .plain{
+        margin-left: 10px;
+    }
+    .hos{
+        margin-left: 20px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 100px;
+        margin-right: 20px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 100px;
+        margin-right: 20px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 100px;
+    }
+    .p1, .p2, .p3, .p4{
+        width: 400px;
+    }
+}
+@media (width < 1005px){
+    main{
+        width: 90%;
+    }
+    .text h1{
+        margin-top: 20px;
+        margin-bottom: 15px;
+        font-size: 35px;
+    }
+    .text h4{
+        font-size: 12px;
+    }
+    .foto{
+        margin-top: 10px;
+        margin-right: 5px;
+    }
+    .g{
+        width: 30px;
+        height: 30px;
+        margin: 15px;
+    }
+    .img_heder{
+        width: 15px;
+        margin-top: 8px;
+    }
+    .div1, .div2, .div3, .div4{
+        height: 220px;
+    }
+    .div1 a{
+        padding: 8px 4px;
+        line-height: 15px;
+        font-size: 12px;
+        width: 100px;
+        height: 15px;
+    }
+    .div2 a{
+        padding: 8px 4px;
+        line-height: 15px;
+        font-size: 12px;
+        width: 100px;
+        height: 15px;
+    }
+    .div3 a{
+        padding: 8px 4px;
+        line-height: 15px;
+        font-size: 12px;
+        width: 100px;
+        height: 15px;
+    }
+    .div4 a{
+        padding: 8px 4px;
+        line-height: 15px;
+        font-size: 12px;
+        width: 100px;
+        height: 15px;
+    }
+    .car{
+        margin-left: 250px;
+        height: 190px;
+    }
+    .dom{
+        margin-left: 230px;
+        height: 210px;
+    }
+    .plain{
+        margin-left: 230px;
+        height: 220px;
+    }
+    .hos{
+        margin-left: 240px;
+        height: 210px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 90px;
+        margin-right: 40px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 90px;
+        margin-right: 40px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 90px;
+    }
+    h3, h2{
+        font-size: 12px;
+    }
+    .p1, .p2, .p3, .p4{
+        font-size: 8px;
+        width: 380px;
+    }
+    .dop1_1 p{
+        font-size: 8px;
+    }
+    .dop1_2 p{
+        font-size: 8px;
+    }
+    .dop1_3 p{
+        font-size: 8px;
+    }
+    .dop2_1 p{
+        font-size: 8px;
+    }
+    .dop2_2 p{
+        font-size: 8px;
+    }
+    .dop2_3 p{
+        font-size: 8px;
+    }
+    .dop3_1 p{
+        font-size: 8px;
+    }
+    .dop3_2 p{
+        font-size: 8px;
+    }
+    .dop3_3 p{
+        font-size: 8px;
+    }
+    .dop4_1 p{
+        font-size: 8px;
+    }
+    .dop4_2 p{
+        font-size: 8px;
+    }
+    .dop4_3 p{
+        font-size: 8px;
+    }
+}
+@media (width < 960px){
+    .car{
+        margin-left: 220px;
+    }
+    .dom{
+        margin-left: 200px;
+    }
+    .plain{
+        margin-left: 200px;
+    }
+    .hos{
+        margin-left: 210px;
+    }
+}
+@media (width < 925px){
+    .car{
+        margin-left: 190px;
+    }
+    .dom{
+        margin-left: 170px;
+    }
+    .plain{
+        margin-left: 170px;
+    }
+    .hos{
+        margin-left: 180px;
+    }
+}
+@media (width < 920px){
+    .ooo-logo{
+        margin-left: 15px;
+    }
+}
+@media (width < 895px){
+    .car{
+        margin-left: 160px;
+    }
+    .dom{
+        margin-left: 140px;
+    }
+    .plain{
+        margin-left: 140px;
+    }
+    .hos{
+        margin-left: 150px;
+    }
+}
+@media (width < 860px){
+    .car{
+        margin-left: 130px;
+    }
+    .dom{
+        margin-left: 110px;
+    }
+    .plain{
+        margin-left: 110px;
+    }
+    .hos{
+        margin-left: 120px;
+    }
+}
+@media (width < 825px){
+    .car{
+        margin-left: 100px;
+    }
+    .dom{
+        margin-left: 80px;
+    }
+    .plain{
+        margin-left: 80px;
+    }
+    .hos{
+        margin-left: 90px;
+    }
+}
+@media (width < 795px){
+    .car{
+        margin-left: 70px;
+    }
+    .dom{
+        margin-left: 50px;
+    }
+    .plain{
+        margin-left: 50px;
+    }
+    .hos{
+        margin-left: 60px;
+    }
+}
+@media (width < 768px){
+	.bobyy h3, .form h3{
+		font-size: 16px;
+		margin: 0 0 20px 0;
+	}
+	.bobyy a{
+		font-size: 14px;
+		margin:  0 0 10px 0;
+	}
+	.footer{
+		padding: 20px 0 0 0;
+	}
+	.bobyy .container{
+		margin-top: 20px;
+	}
+	#footer-form{
+		font-size: 15px;
+		height: 45px;
+		width: 220px;
+	}
+	#footer-btn{
+		font-size: 15px;
+		width: 70px;
+		height: 45px;
+	}
+    .form{
+        padding-top: 20px;
+    }
+}
+@media (width < 760px){
+    .car{
+        margin-left: 40px;
+    }
+    .dom{
+        margin-left: 20px;
+    }
+    .plain{
+        margin-left: 20px;
+    }
+    .hos{
+        margin-left: 30px;
+    }
+}
+@media (width < 725px){
+    h3, h2{
+        font-size: 11px;
+    }
+    .p1, .p2, .p3, .p4{
+        width: 320px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 70px;
+        margin-right: 30px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 70px;
+        margin-right: 30px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 70px;
+    }
+    .car{
+        margin-left: 75px;
+    }
+    .dom{
+        margin-left: 60px;
+    }
+    .plain{
+        margin-left: 60px;
+    }
+    .hos{
+        margin-left: 70px;
+    }
+}
+@media (width < 703px){
+    .car{
+        margin-left: 45px;
+    }
+    .dom{
+        margin-left: 30px;
+    }
+    .plain{
+        margin-left: 30px;
+    }
+    .hos{
+        margin-left: 40px;
+    }
+}
+@media (width < 670px){
+    .car{
+        margin-left: 15px;
+    }
+    .dom{
+        margin-left: 0px;
+    }
+    .plain{
+        margin-left: 0px;
+    }
+    .hos{
+        margin-left: 10px;
+    }
+}
+@media (width < 640px){
+    h3, h2{
+        font-size: 10px;
+        margin-bottom: 7px;
+    }
+    .p1, .p2, .p3, .p4{
+        font-size: 7px;
+        width: 250px;
+    }
+    .dop1_1 p{
+        font-size: 7px;
+    }
+    .dop1_2 p{
+        font-size: 7px;
+    }
+    .dop1_3 p{
+        font-size: 7px;
+    }
+    .dop2_1 p{
+        font-size: 7px;
+    }
+    .dop2_2 p{
+        font-size: 7px;
+    }
+    .dop2_3 p{
+        font-size: 7px;
+    }
+    .dop3_1 p{
+        font-size: 7px;
+    }
+    .dop3_2 p{
+        font-size: 7px;
+    }
+    .dop3_3 p{
+        font-size: 7px;
+    }
+    .dop4_1 p{
+        font-size: 7px;
+    }
+    .dop4_2 p{
+        font-size: 7px;
+    }
+    .dop4_3 p{
+        font-size: 7px;
+    }
+    .text h1{
+        margin-top: 15px;
+        margin-bottom: 10px;
+        font-size: 25px;
+    }
+    .text h4{
+        font-size: 10px;
+    }
+    .foto{
+        margin-top: 15px;
+        margin-right: 5px;
+    }
+    .g{
+        width: 20px;
+        height: 20px;
+        margin: 10px;
+    }
+    .img_heder{
+        width: 10px;
+        margin-top: 5px;
+    }
+    .div1, .div2, .div3, .div4{
+        height: 170px;
+    }
+    .div1 a{
+        padding: 6px 2px;
+        line-height: 10px;
+        font-size: 8px;
+        width: 70px;
+        height: 10px;
+    }
+    .div2 a{
+        padding: 6px 2px;
+        line-height: 10px;
+        font-size: 8px;
+        width: 70px;
+        height: 10px;
+    }
+    .div3 a{
+        padding: 6px 2px;
+        line-height: 10px;
+        font-size: 8px;
+        width: 70px;
+        height: 10px;
+    }
+    .div4 a{
+        padding: 6px 2px;
+        line-height: 10px;
+        font-size: 8px;
+        width: 70px;
+        height: 10px;
+    }
+    .car{
+        margin-left: 115px;
+        height: 140px;
+    }
+    .dom{
+        margin-left: 100px;
+        height: 160px;
+    }
+    .plain{
+        margin-left: 100px;
+        height: 170px;
+    }
+    .hos{
+        margin-left: 110px;
+        height: 160px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 60px;
+        margin-right: 25px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 60px;
+        margin-right: 25px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 60px;
+    }
+}
+@media (width < 608px){
+    .car{
+        margin-left: 85px;
+    }
+    .dom{
+        margin-left: 70px;
+    }
+    .plain{
+        margin-left: 70px;
+    }
+    .hos{
+        margin-left: 80px;
+    }
+}
+@media (width < 575px){
+    .car{
+        margin-left: 55px;
+    }
+    .dom{
+        margin-left: 40px;
+    }
+    .plain{
+        margin-left: 40px;
+    }
+    .hos{
+        margin-left: 50px;
+    }
+}
+@media (width < 565px){
+	.ooo p{
+		font-size: 14px;
+	}
+	.ooo{
+		align-items: center;
+		gap: 30px;
+	}
+}
+@media (width < 542px){
+    .car{
+        margin-left: 25px;
+    }
+    .dom{
+        margin-left: 10px;
+    }
+    .plain{
+        margin-left: 10px;
+    }
+    .hos{
+        margin-left: 20px;
+    }
+}
+@media (width < 508px){
+    .text h1{
+        margin-top: 15px;
+        margin-bottom: 12px;
+        font-size: 20px;
+    }
+    .text h4{
+        font-size: 10px;
+    }
+    .foto{
+        margin-top: 10px;
+        margin-right: 5px;
+    }
+    .g{
+        width: 20px;
+        height: 20px;
+        margin: 5px;
+    }
+    .img_heder{
+        width: 10px;
+        margin-top: 0px;
+    }
+    .car{
+        margin-top: 25px;
+        margin-left: 45px;
+        height: 110px;
+    }
+    .dom{
+        margin-top: 15px;
+        margin-left: 30px;
+        height: 130px;
+    }
+    .plain{
+        margin-top: 15px;
+        margin-left: 30px;
+        height: 140px;
+    }
+    .hos{
+        margin-top: 15px;
+        margin-left: 40px;
+        height: 130px;
+    }
+}
+@media (width < 495px){
+    .car{
+        margin-left: 15px;
+    }
+    .dom{
+        margin-left: 0px;
+    }
+    .plain{
+        margin-left: 0px;
+    }
+    .hos{
+        margin-left: 10px;
+    }
+}
+@media (width < 460px){
+    #footer-form{
+        width: 200px;
+    }
+    .dop1_1, .dop2_1, .dop3_1, .dop4_1{
+        width: 50px;
+        margin-right: 15px;
+    }
+    .dop1_2, .dop2_2, .dop3_2, .dop4_2{
+        width: 50px;
+        margin-right: 15px;
+    }
+    .dop1_3, .dop2_3, .dop3_3, .dop4_3{
+        width: 50px;
+    }
+    .p1, .p2, .p3, .p4{
+        width: 200px;
+    }
+    .car{
+        margin-left: 50px;
+    }
+    .dom{
+        margin-left: 35px;
+    }
+    .plain{
+        margin-left: 35px;
+    }
+    .hos{
+        margin-left: 45px;
+    }
+}
+@media (width < 445px){
+    .car{
+        margin-left: 20px;
+    }
+    .dom{
+        margin-left: 5px;
+    }
+    .plain{
+        margin-left: 5px;
+    }
+    .hos{
+        margin-left: 15px;
+    }
+}
+@media (width < 426px){
+    .text h1{
+        margin-top: 15px;
+        margin-bottom: 12px;
+        font-size: 17px;
+    }
+    .text h4{
+        font-size: 10px;
+        margin-left: 30px;
+    }
+    .foto{
+        margin-top: 10px;
+        margin-right: 5px;
+    }
+    .g{
+        width: 20px;
+        height: 20px;
+        margin: 5px;
+    }
+    .img_heder{
+        width: 10px;
+        margin-top: 0px;
+    }
+    h2{
+        font-size: 20px;
+        margin-bottom: 8px;
+        text-align: center;
+    }
+    h3{
+        font-size: 14px;
+    }
+    /* автострахование */
+    .div1{
+        display: flex;
+        flex-flow: column;
+        height: 500px;
+    }
+    .car{
+        float: none;
+        height: 270px;
+        margin: auto;
+    }
+    .p1{
+        font-size: 12px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .dop1_1{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop1_2{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop1_3{
+        width: 100%;
+    }
+    .dop1_1 p{
+        font-size: 12px;
+    }
+      .dop1_2 p{
+        font-size: 12px;
+    }
+      .dop1_3 p{
+        font-size: 12px;
+    }
+    /* недвижимость*/
+    .div2{
+        display: flex;
+        flex-flow: column;
+        height: 500px;
+    }
+    .dom{
+        float: none;
+        height: 270px;
+        margin: auto;
+    }
+    .p2{
+        font-size: 12px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .dop2_1{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop2_2{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop2_3{
+        width: 100%;
+    }
+    .dop2_1 p{
+        font-size: 12px;
+    }
+    .dop2_2 p{
+        font-size: 12px;
+    }
+    .dop2_3 p{
+        font-size: 12px;
+    }
+    /* путишествия */
+    .div3{
+        display: flex;
+        flex-flow: column;
+        height: 500px;
+    }
+    .plain{
+        float: none;
+        height: 270px;
+        margin: auto;
+    }
+    .p3{
+        font-size: 12px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .dop3_1{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop3_2{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop3_3{
+        width: 100%;
+    }
+    .dop3_1 p{
+        font-size: 12px;
+    }
+    .dop3_2 p{
+        font-size: 12px;
+    }
+    .dop3_3 p{
+        font-size: 12px;
+    }
+    /* здоровье */
+    .div4{
+        display: flex;
+        flex-flow: column;
+        height: 500px;
+    }
+    .hos{
+        float: none;
+        height: 260px;
+        margin: auto;
+    }
+    .p4{
+        font-size: 12px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .dop4_1{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop4_2{
+        width: 100%;
+        margin-right: 30px;
+    }
+    .dop4_3{
+        width: 100%;
+    }
+    .dop4_1 p{
+        font-size: 12px;
+    }
+    .dop4_2 p{
+        font-size: 12px;
+    }
+    .dop4_3 p{
+        font-size: 12px;
+    }
+    .footer-1, .footer-2, .footer-3, .form{
+		width: 100%;
+	}
+	.footer{
+		gap: 20px;
+	}
+	.bobyy a{
+		font-size: 16px;
+	}
+	.bobyy h3, .form h3{
+		font-size: 20px;
+	}
+	.form h3{
+		text-align: center;
+	}
+	#footer-form{
+		margin: 0;
+	}
+	.form-container{
+		display: flex;
+		flex-flow: row;
+		align-items: center;
+		justify-content: center	;
+	}
+	.ooo p{
+		font-size: 12px;
+	}
+}
+@media (width < 360px){
+
+    .dop1_1 p{
+        font-size: 10px;
+    }
+    .dop1_2 p{
+        font-size: 10px;
+    }
+    .dop1_3 p{
+        font-size: 10px;
+    }
+    .dop2_1 p{
+        font-size: 10px;
+    }
+    .dop2_2 p{
+        font-size: 10px;
+    }
+    .dop2_3 p{
+        font-size: 10px;
+    }
+    .dop3_1 p{
+        font-size: 10px;
+    }
+    .dop3_2 p{
+        font-size: 10px;
+    }
+    .dop3_3 p{
+        font-size: 10px;
+    }
+    .dop4_1 p{
+        font-size: 10px;
+    }
+    .dop4_2 p{
+        font-size: 10px;
+    }
+    .dop4_3 p{
+        font-size: 10px;
+    }
+    h3{
+        font-size: 13px;
+    }
+    .car{
+       height: 240px;
+    }
+    .dom{
+        height: 240px;
+    }
+    .plain{
+        height: 240px;
+    }
+    .hos{
+        height: 230px;
+    }
+    .dop1_1{
+        margin-right: 20px;
+    }
+    .dop1_2{
+        margin-right: 20px;
+    }
+    .dop2_1{
+        margin-right: 16px;
+    }
+    .dop2_2{
+        margin-right: 16px;
+    }
+    .dop3_1{
+        margin-right: 16px;
+    }
+    .dop3_2{
+        margin-right: 16px;
+    }
+    .text h4{
+        font-size: 10px;
+        margin-left: 15px;
+    }
+    .text h1{
+        margin-top: 15px;
+        margin-bottom: 12px;
+        font-size: 14px;
+    }
+}

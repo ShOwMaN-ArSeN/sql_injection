@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="icon" sizes="60X60" href="foto/logo.svg">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <a class="close">
+       <div class="gg">
+          <div class="g">
+             <img src="foto/g.png"> 
+          </div>
+       </div>
+    </a>
+    
+    <main>
+        <div class="profile-container">
+            <section class="profile-header">
+                <div class="user-avatar">
+                </div>
+                <div class="user-info">
+                    <h1>User@gmail.com</h1>
+                    <p class="user-id">Id: 1234567890</p>
+                </div>
+            </section>
+
+            <section class="balances-section">
+                <h2>Мои счета</h2>
+                <div class="balances-grid">
+                    <div class="balance-card main-card">
+                        <div class="card-header">
+                            <h3>Основной счет</h3>
+                            <span class="card-number">**** 5678</span>
+                        </div>
+                        <div class="balance-amount">
+                            <span class="amount">1 205</span>
+                            <span class="currency">USD</span>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Пополнить</button>
+                            <button class="btn-secondary">Перевести</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </main>
+    
+    <script>
+        let continueButton = document.querySelector('.close');
+        continueButton.addEventListener('click', () => {
+            window.location.href = 'forma.html'; 
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const email = localStorage.getItem("user_email");
+            const id = localStorage.getItem("user_id");
+
+            if(!email || !id){
+                alert("Вы не авторизованы!");
+                window.location.href = "forma.html";
+            }
+
+            document.querySelector("h1").innerText = email;
+            document.querySelector(".user-id").innerText = "ID: " + id;
+        });
+    </script> 
+</body>
+</html>

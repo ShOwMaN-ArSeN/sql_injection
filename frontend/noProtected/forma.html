@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title>
+    <link rel="icon" sizes="60X60" href="foto/logo.svg">
+    <link rel="stylesheet" href="css/forma.css">
+    <link rel="stylesheet" href="css/media3.css">
+</head>
+<body>
+    <a class="close">
+       <div class="gg">
+        <div class="g">
+            <img src="foto/g.png"> 
+          </div>
+       </div>
+    </a>
+    <main>
+    <div class="form">
+    <h1>Вход</h1>
+    <div class="conteiner">
+    <form id="loginForm">
+    <input class="email" id="email" placeholder="Email">
+    <input class="password" id="password" placeholder="Password">
+    <button type="submit" class="voity">Продолжить</button>
+    </form>
+    </div>
+    </div>
+    </main>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const response = await fetch('http://localhost:3000/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email, password })
+            });
+            const result = await response.json();
+            console.log(result.rows);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+/*боди сайта*/
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+   background-color: #F5F5F5;
+   font-family: sans-serif;
+   scroll-behavior: smooth;
+}
+.boby_wraper{
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+} 
+main{
+  width: 70%;
+  margin: auto;
+  margin-top:  170px;
+}
+main h1{
+  text-align: center;
+  margin-top: 150px;
+  margin-bottom: 50px;
+  font-size: 50px;
+}
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+button a{
+  text-decoration: none;
+  color: black;
+}
+
+/* Шапка сайта */
+li button{
+  border: 0;
+  background-color: white;
+  color: black;
+  line-height: 10px;
+  font-size: 15px;
+}
+header{
+   background-color: white;
+   margin: 0 auto;
+   width: 100%;
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 20;
+}
+.header__burger-btn{
+  display: none;
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  z-index: 10;
+  cursor: pointer;
+}
+.header__burger-btn span{
+  position: absolute;
+  width: 30px;
+  height: 3px;
+  left: 10px;
+  background-color: black;
+  transition: background-color .5s ease-in-out, opacity .25s, transform .5s;
+}
+.header__burger-btn:hover span{
+  background-color: #5599FF;
+}
+.header__burger-btn span:nth-child(1){
+  transform: translateY(-10px);
+}
+/* .header__burger-btn span:nth-child(2){} */
+.header__burger-btn span:nth-child(3){
+  transform: translateY(10px);
+}
+/* Крестик */
+.header.open .header__burger-btn span:nth-child(1){
+  transform: translateY(0) rotate(45deg);
+}
+.header.open .header__burger-btn span:nth-child(2){
+  opacity: 0;
+}
+.header.open .header__burger-btn span:nth-child(3){
+  transform: translateY(0) rotate(-45deg);
+}
+.all_header{
+   display: flex;
+   justify-content: space-between;
+   align-items: end;
+   width: 70%;
+   margin: auto;
+   padding: 20px 0 40px;
+}
+.logo{
+   display: flex;
+   align-items: end;
+   gap: 3px;
+}
+.logo img{
+   width: 50px;
+}
+.logo h1{
+  line-height: 30px;
+  font-size: 40px;
+}
+li a{
+   text-decoration: none;
+   color: black;
+   font-size: 15px;
+   line-height: 10px;
+   margin-left: 20px;
+   transition: color .4s ease-in-out;
+}
+li a:hover{
+  color: #5599FF;
+}
+nav ul{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ul li {
+  list-style-type: none;
+  transition: transform 0.4s ease-in-out;
+}
+li button{
+  transition: transform 0.4s ease-in-out;
+}
+.menu{
+  transition: transform 0.4s ease-in-out;
+}
+li button:hover{
+  transform: scale(1.15);
+}
+.link{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+ .arrow{
+  width: 20px;
+} 

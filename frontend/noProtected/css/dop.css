@@ -1,0 +1,109 @@
+/* Дополнительно */
+.div14, .div15, .div16{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 25%;
+  height: 350px;
+}
+.dopolnitelno{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div14{
+  text-align: center;
+  background-image: url(../foto/12.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div14:hover{
+  transform: scale(1.05);
+}
+.div15{
+  text-align: center;
+  background-image: url(../foto/15.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div15:hover{
+  transform: scale(1.05);
+}
+.div16{
+  text-align: center;
+  background-image: url(../foto/16.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div16:hover{
+  transform: scale(1.05);
+}
+.div14 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  color: black;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div14 a:hover{
+  background-color: #cee1e9;
+}
+.div15 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  color: black;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div15 a:hover{
+  background-color: #cee1e9;
+}
+.div16 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: black;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div16 a:hover{
+  background-color: #cee1e9;
+}

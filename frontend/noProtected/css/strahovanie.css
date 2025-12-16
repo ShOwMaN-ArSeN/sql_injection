@@ -1,0 +1,77 @@
+/* Страхование */
+.div12 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  color: black;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div12 a:hover{
+  background-color: #cee1e9;
+}
+.div13 a{
+  text-decoration: none;
+  border-radius: 5px;
+  border: 0px;
+  background: #F5F5F5;
+  padding: 8px 0;
+  line-height: 16px;
+  text-align: center;
+  font-size: 15px;
+  position: absolute;
+  color: black;
+  bottom: 30px;
+  left: 30px;
+  width: 110px;
+  height: 15px;
+  transition: background-color 0.4s ease-in-out;
+}
+.div13 a:hover{
+  background-color: #cee1e9;
+}
+.strashovanie{
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+.div12, .div13{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  font-size: 21px;
+  color: black;
+  position: relative;
+  width: 42%;
+  height: 300px;
+}
+.div12{
+  text-align: center;
+  background-image: url(../foto/2.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div12:hover{
+  transform: scale(1.05);
+}
+.div13{
+  background-image: url(../foto/9.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  transition: transform 0.3s ease-in-out;
+}
+.div13:hover{
+  transform: scale(1.05);
+}
